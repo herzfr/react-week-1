@@ -18,7 +18,7 @@ const Home = () => {
       <div className="app-home">
         <ul className="app-home__product">
           {products.map((product) => (
-            <li className="app-home__product__item">
+            <li key={product.id} className="app-home__product__item">
               <ProductCard
                 data={product}
                 onUpdate={() => onUpdate(product)}

@@ -14,9 +14,14 @@ export const Nav = () => {
 
   return (
     <ul className="app-nav">
-      {navigation.map((item, index) => (
-        <li className="app-nav__item">
-          <NavLink key={index} to={item.href}>
+      {navigation.map((item) => (
+        <li key={item.name} className="app-nav__item">
+          <NavLink
+            className={({ isActive }) =>
+              isActive ? "app-nav__item__active" : ""
+            }
+            to={item.href}
+          >
             {item.name}
           </NavLink>
         </li>

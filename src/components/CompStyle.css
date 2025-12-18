@@ -24,6 +24,10 @@
   text-decoration: none;
 }
 
+.app-nav__item__active {
+  color: blue !important;
+}
+
 .app-product {
   display: flex;
   flex-direction: column;
